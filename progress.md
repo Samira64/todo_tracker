@@ -24,8 +24,8 @@ Status legend: `[ ]` not started, `[x]` done.
 - [x] Initialize a Git repository.
 - [x] Commit the generated Rails baseline.
 - [x] Create this progress tracker.
-- [ ] Connect the repository to GitHub.
-- [ ] Push the local `main` branch to GitHub.
+- [x] Connect the repository to GitHub.
+- [x] Push the local `main` branch to GitHub.
 
 ## Phase 1 — Core task model
 
@@ -157,4 +157,4 @@ Add these only after the core application is complete.
 
 ## Current milestone
 
-Phase 0 — Foundation and repository setup.
+Phase 1 — Core task model.
