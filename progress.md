@@ -31,7 +31,7 @@ Status legend: `[ ]` not started, `[x]` done.
 
 Build the data structure that represents todo items.
 
-- [ ] Create the `Task` model and migration.
+- [x] Create the `Task` model and migration.
 - [ ] Add `title` as a required string.
 - [ ] Add `description` as optional text.
 - [ ] Add `status` with `pending`, `in_progress`, and `done` states.
