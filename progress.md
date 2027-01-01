@@ -32,16 +32,16 @@ Status legend: `[ ]` not started, `[x]` done.
 Build the data structure that represents todo items.
 
 - [x] Create the `Task` model and migration.
-- [ ] Add `title` as a required string.
-- [ ] Add `description` as optional text.
-- [ ] Add `status` with `pending`, `in_progress`, and `done` states.
-- [ ] Add `priority` with low, normal, and high levels.
-- [ ] Add an optional `due_on` date.
-- [ ] Add `completed_at` for finished tasks.
-- [ ] Set database defaults and null constraints.
-- [ ] Add model validations for required fields.
-- [ ] Add model tests for validations, defaults, and status changes.
-- [ ] Run migrations in development and test.
+- [x] Add `title` as a required string.
+- [x] Add `description` as optional text.
+- [x] Add `status` with `pending`, `in_progress`, and `done` states.
+- [x] Add `priority` with low, normal, and high levels.
+- [x] Add an optional `due_on` date.
+- [x] Add `completed_at` for finished tasks.
+- [x] Set database defaults and null constraints.
+- [x] Add model validations for required fields.
+- [x] Add model tests for validations, defaults, and status changes.
+- [x] Run migrations in development and test.
 
 ## Phase 2 — Task CRUD
 
@@ -157,4 +157,4 @@ Add these only after the core application is complete.
 
 ## Current milestone
 
-Phase 1 — Core task model.
+Phase 2 — Task CRUD.
